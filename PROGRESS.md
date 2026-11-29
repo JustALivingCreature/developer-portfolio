@@ -10,28 +10,32 @@ This file tracks my progress on coding and web development platforms as part of 
 - [x] Complete Arithmetic Operators
 - [x] Pass Python (Basic) Skill Certification Test
 - [x] Earn Python (Basic) Certificate
-- [ ] Add certificate image to this repository
+- [x] Upload certificate image to this repository
 - [ ] Record public profile URL
+
+Certificate: `HackerRank Python(basics).png`
 
 ## 2. LeetCode
 
-- [ ] Create free account and complete profile
-- [ ] Attempt Two Sum (#1) using Python 3
-- [ ] Read Two Sum editorial
-- [ ] Attempt Palindrome Number (#9) using Python 3
-- [ ] Read Palindrome Number editorial
-- [ ] Record public profile URL
+- [x] Create account and complete profile
+- [x] Solve Two Sum (#1) using Python 3
+- [x] Solve Palindrome Number (#9) using Python 3
+- [x] Record public profile URL
+
+Profile: https://leetcode.com/u/JustALivingCreature/
 
 ## 3. freeCodeCamp
 
-- [ ] Create account and complete public profile
-- [ ] Complete Cat Photo App (Steps 1–15)
-- [ ] Complete Cafe Menu (Steps 1–10)
-- [ ] Record public profile URL
+- [x] Create account and complete profile
+- [x] Complete Cat Photo App
+- [x] Complete Cafe Menu (Steps 1–10)
+- [x] Record public profile URL
+
+Profile: https://www.freecodecamp.org/fcc-21633c31-925e-4251-9ea5-c749d6cb0253
 
 ## 4. Other Learning Platforms
 
-Platforms to explore later:
+Optional platforms to explore later:
 
 - GeeksforGeeks
 - Kaggle
@@ -39,12 +43,12 @@ Platforms to explore later:
 ## 5. Weekly Goals
 
 - Practise Python and problem-solving regularly.
-- Work through the assigned coding platform exercises.
-- Maintain consistent progress without compromising university coursework.
+- Work through assigned coding platform exercises.
+- Maintain consistent progress alongside university coursework.
 
 ## 6. Monthly Milestones
 
-- Complete the assigned HackerRank activities and preserve the certificate.
-- Attempt the selected LeetCode problems and understand their solutions.
-- Make progress on the freeCodeCamp Responsive Web Design curriculum.
+- Complete assigned HackerRank activities and preserve the certificate.
+- Practise problem-solving on LeetCode.
+- Progress through the freeCodeCamp Responsive Web Design curriculum.
 - Update this tracker as tasks are completed.
