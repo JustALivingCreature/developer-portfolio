@@ -11,7 +11,7 @@ This file tracks my progress on coding and web development platforms as part of 
 - [x] Pass Python (Basic) Skill Certification Test
 - [x] Earn Python (Basic) Certificate
 - [x] Upload certificate image to this repository
-- [ ] Record public profile URL
+- [x] Record public profile URL
 
 Certificate: `HackerRank Python(basics).png`
 
